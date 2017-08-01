@@ -14,3 +14,5 @@ Welcome to the rpcalc wiki!
 
 本專案適合作為計算機程式的進階專題題目.
 
+與本專案有關的中階專題題目為利用 Python3,  Eric6 與 PyQt5 改寫 http://doc.qt.io/qt-5/qtwidgets-widgets-calculator-example.html 圖形介面計算機程式, 已經利用 Python3 與 PyQt5 建立的程式碼位於: https://github.com/baoboa/pyqt5/blob/master/examples/widgets/calculator.py, 專案協同者必須先逐步利用 Eric6 建立專案, 以 Qt Designer 建立圖形介面 .ui, 編譯成 .py 程式後配合對應的 Dialog 程式碼中置入的按鈕運算邏輯完成簡單的圖形介面視窗計算機程式.
+
