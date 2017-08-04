@@ -34,3 +34,5 @@ if __name__ == "__main__":
 表示若執行時 __name__ 為 "__main__" 時可以執行, 也可作為其他主程式的子模組, 其中再導入 PyQt5.QtWidgets 中的 QApplication 以及位於 gui 目錄中 button.py 中的 Button 物件, 並利用此物件產生 main 案例後, 利用此 Dialog 物件的 show() 方法顯示 button.ui 中所設計的按鈕畫面.
 
 基本計算機運算邏輯除了 signal/slot 自行編寫外, 其餘物件取自 https://github.com/baoboa/pyqt5/blob/master/examples/widgets/calculator.py, 目前計算機可以進行數字的 + - * 與 /, 以及 =, 其他按鍵功能則尚未處理.
+
+使用 mde1a1 主機下的 python2017fall_36 可攜系統, 必須注意 Git 採用最新版本, 即便使用者設定 y:\home\.gitconfig 後, 在 git push 時, git 會要求在另一視窗中以帳號密碼登入, 之後此一認證會永久存在 控制台 -> 使用者帳號與家庭安全 -> 認證管理員 -> 一般認證, 若需要改變git push 的帳號時, 必須刪除此一般認證後才能夠以新帳號密碼登入 git.
