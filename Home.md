@@ -20,3 +20,5 @@
 
 http://thecodeinn.blogspot.tw/2013/07/tutorial-pyqt-calculator.html
 
+採用 Python3 與 PyQt5 所編寫的 rpCalc (reverse polish notation calculator): http://rpcalc.bellz.org/
+
